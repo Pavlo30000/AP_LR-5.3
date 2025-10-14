@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Projects\\Polytechnic\\Laboratory\\AP\\AP_LR-5.3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{15F0F1F4-F1B7-475E-B77D-F73DB0881D07}|AP_LR-5.3\\AP_LR-5.3.vcxproj|C:\\Projects\\Polytechnic\\Laboratory\\AP\\AP_LR-5.3\\AP_LR-5.3\\AP_LR-5.3.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{15F0F1F4-F1B7-475E-B77D-F73DB0881D07}|AP_LR-5.3\\AP_LR-5.3.vcxproj|solutionrelative:AP_LR-5.3\\AP_LR-5.3.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1723FD3C-92BD-E27E-67A3-92BABFB90E1A}|UnitTest\\UnitTest.vcxproj|C:\\Projects\\Polytechnic\\Laboratory\\AP\\AP_LR-5.3\\UnitTest\\UnitTest.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1723FD3C-92BD-E27E-67A3-92BABFB90E1A}|UnitTest\\UnitTest.vcxproj|solutionrelative:UnitTest\\UnitTest.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UnitTest.cpp",
+              "DocumentMoniker": "C:\\Projects\\Polytechnic\\Laboratory\\AP\\AP_LR-5.3\\UnitTest\\UnitTest.cpp",
+              "RelativeDocumentMoniker": "UnitTest\\UnitTest.cpp",
+              "ToolTip": "C:\\Projects\\Polytechnic\\Laboratory\\AP\\AP_LR-5.3\\UnitTest\\UnitTest.cpp",
+              "RelativeToolTip": "UnitTest\\UnitTest.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-14T23:33:48.237Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AP_LR-5.3.cpp",
+              "DocumentMoniker": "C:\\Projects\\Polytechnic\\Laboratory\\AP\\AP_LR-5.3\\AP_LR-5.3\\AP_LR-5.3.cpp",
+              "RelativeDocumentMoniker": "AP_LR-5.3\\AP_LR-5.3.cpp",
+              "ToolTip": "C:\\Projects\\Polytechnic\\Laboratory\\AP\\AP_LR-5.3\\AP_LR-5.3\\AP_LR-5.3.cpp",
+              "RelativeToolTip": "AP_LR-5.3\\AP_LR-5.3.cpp",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAADEAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-14T18:31:26.935Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
